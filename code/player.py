@@ -1,24 +1,21 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
-
-from Entity import Entity
+import pygame
+from code.entity import Entity
+from code.bullet import Bullet
 
 
 class Player(Entity):
     def __init__(self):
-        self.score = None
+        super().__init__("Player", "./asset/IdlePlayer.png", pos=(100, 200), size=(50, 50), health=100)
+        self.bullets = pygame.sprite.Group()
 
-    def move(self, ):
-        pass
+    # Shoot bullet
+    def attack(self):
+        bullet = Bullet(self.rect.centerx + 25, self.rect.centery)
+        self.bullets.add(bullet)
+        return bullet
 
-    def attack(self, ):
-        pass
-
-    def run(self, ):
-        pass
-
-    def Operation1(self, ):
-        pass
-
-    def takeDamage(self, damage):
-        pass
+    # Update bullets
+    def update(self):
+        self.bullets.update()

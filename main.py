@@ -1,11 +1,14 @@
-import pygame
+from code.game import Game
 
-pygame.init()
-window = pygame.display.set_mode(size=(600, 480))
+# Show instructions in terminal
+print("================= INSTRUÇÕES DO JOGO RU: 4701446 ==================")
+print("- Use as setas ↑ ↓ ← → para mover o personagem")
+print("- Aperte ESPAÇO para atirar")
+print("- Mata os monstros para ganhar pontos")
+print("- Pressione M para voltar ao menu nas telas de High Score e Credit")
+print("- Objetivo: matar os monstros e passar de nível")
+print("==================================================================")
 
-while True:
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            pygame.quit()
-            quit()
-
+# Start the game
+game = Game()
+game.run()

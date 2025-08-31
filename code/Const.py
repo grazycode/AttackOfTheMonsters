@@ -1,0 +1,8 @@
+WIN_WIDTH = 576
+WIN_HEIGTH = 324
+
+# Colors
+COLOR_WHITE = (255, 255, 255)
+
+# Menu options
+MENU_OPTION = ('START', 'HIGH SCORE', 'CREDIT', 'EXIT')
